@@ -1,0 +1,65 @@
+{
+ "indonesia": {
+  "idr_per_usd_start": 16668.0,
+  "idr_per_usd_end": 18483.0,
+  "usd_per_idr_change": -0.0982,
+  "xisc_ret_idr": -0.1642,
+  "xisc_ret_usd": -0.2537,
+  "xisc_zero_volume_days": 82,
+  "xisc_days": 239,
+  "xisc_vol_all_days": 0.586,
+  "xisc_share_days_price_unchanged": 0.433,
+  "eido_ret_usd": -0.4411
+ },
+ "group_medians": {
+  "ret_2026": {
+   "G20 (non-G7)": -0.0635,
+   "G7": 0.0576,
+   "SE Asia (non-G20)": -0.0437
+  },
+  "vol": {
+   "G20 (non-G7)": 0.2522,
+   "G7": 0.1835,
+   "SE Asia (non-G20)": 0.1998
+  },
+  "max_dd": {
+   "G20 (non-G7)": -0.2873,
+   "G7": -0.1454,
+   "SE Asia (non-G20)": -0.2229
+  },
+  "country_specific_share": {
+   "G20 (non-G7)": 0.5537,
+   "G7": 0.2865,
+   "SE Asia (non-G20)": 0.5996
+  }
+ },
+ "corr_with_spy": {
+  "SPY": 1.0,
+  "EWC": 0.69,
+  "EWU": 0.59,
+  "EWG": 0.71,
+  "EWQ": 0.64,
+  "EWI": 0.68,
+  "EWJ": 0.8,
+  "MCHI": 0.5,
+  "INDA": 0.39,
+  "EWZ": 0.37,
+  "EWW": 0.51,
+  "EWY": 0.69,
+  "EWA": 0.67,
+  "KSA": 0.43,
+  "EZA": 0.61,
+  "TUR": 0.46,
+  "ARGT": 0.55,
+  "EIDO": 0.34,
+  "EZU": 0.77,
+  "VNM": 0.39,
+  "EWM": 0.47,
+  "THD": 0.55,
+  "EWS": 0.61,
+  "EPHE": 0.46
+ },
+ "n_days": 249,
+ "first": "2026-01-02",
+ "last": "2026-12-30"
+}
