@@ -2,7 +2,7 @@
 
 A sales strategy and quant project. Which ETF issuers should an index provider pitch for an Indonesia / ASEAN benchmark, how should limited sales hours be split, and what is the plan worth once risk is counted?
 
-*Student portfolio project, not affiliated with S&P Dow Jones Indices. Not investment advice. The product is hypothetical. All market inputs are real public data (see [`data_sources.md`](data_sources.md)). Behavioral inputs are labeled assumptions with sensitivity tests.*
+*Student portfolio project, not affiliated with S&P Dow Jones Indices. Not investment advice. The product is hypothetical. All market inputs are real public data (see [`data_sources.md`](data_sources.md)). Behavioral inputs are labeled assumptions with sensitivity tests.* See [COMPLIANCE.md](COMPLIANCE.md) for disclosures, comparison caveats and data use.
 
 ![Assets by index provider](charts/assets_by_provider.png)
 
@@ -51,7 +51,7 @@ A block-bootstrap simulation (20,000 one-year paths) of a hypothetical $10,000 u
 
 ![Scenario loss probability](charts/scenario_loss_probability.png)
 
-In the neutral case, a single-country Indonesia position has a **42%** chance of losing more than 10% in a year, vs. **24%** for an equal-weight ASEAN basket and **24%** for SPY. Results: `scenario_probabilities.csv`.
+In the neutral case, a single-country Indonesia position has a **42%** chance of losing more than 10% in a year, vs. **24%** for an equal-weight ASEAN basket and **24%** for SPY. These options differ in risk, diversification, liquidity and fees. Probabilities are hypothetical and exclude trading costs and taxes. Results: `scenario_probabilities.csv`.
 
 > **Disclaimer:** This is an educational analysis of historical data, not investment advice. Past returns don't predict future results, and every option shown can lose money.
 
